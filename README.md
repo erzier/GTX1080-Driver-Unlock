@@ -111,6 +111,8 @@ The latter was identified through systematic testing of registry parameters extr
 
 Combining `SuppressClassList = "95A1"` with `RmDisableDHKeyExchange = 1` ultimately enabled successful unlocking while preserving hardware video decoding across the tested newer driver branches.
 
+For detailed experimental results and registry parameter compatibility, see [Experimental Results](TEST_RESULTS.md).
+
 ## Important Notes
 
 - Successful driver unlocking does not guarantee stable operation.
@@ -148,5 +150,3 @@ This project is intended for technical research and educational purposes.
 It is an independent community research project and is not affiliated with or endorsed by NVIDIA.
 
 Use the information provided in this repository at your own risk.
-
-For detailed experimental results and registry parameter compatibility, see [Experimental Results](TEST_RESULTS.md).
