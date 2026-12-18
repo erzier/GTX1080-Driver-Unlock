@@ -113,6 +113,8 @@ reg add "HKLM\SYSTEM\CurrentControlSet\Control\Class\{4D36E968-E325-11CE-BFC1-08
 
 最终，通过组合 `SuppressClassList = "95A1"` 与 `RmDisableDHKeyExchange = 1`，实现了较新驱动分支的解锁，并保留硬件视频解码功能。
 
+详细的实验结果及注册表参数兼容性测试，请参阅[实验测试记录](TEST_RESULTS.zh-CN.md)。
+
 ## 注意事项
 
 - 驱动解锁不等于稳定使用。
@@ -150,6 +152,3 @@ reg add "HKLM\SYSTEM\CurrentControlSet\Control\Class\{4D36E968-E325-11CE-BFC1-08
 本项目为独立社区研究项目，与 NVIDIA 官方不存在隶属或授权关系。
 
 使用本项目提供的方法所产生的风险，由使用者自行承担。
-
-
-详细的实验结果及注册表参数兼容性测试，请参阅[实验测试记录](TEST_RESULTS.zh-CN.md)。
