@@ -148,3 +148,5 @@ This project is intended for technical research and educational purposes.
 It is an independent community research project and is not affiliated with or endorsed by NVIDIA.
 
 Use the information provided in this repository at your own risk.
+
+For detailed experimental results and registry parameter compatibility, see [Experimental Results](TEST_RESULTS.md).
