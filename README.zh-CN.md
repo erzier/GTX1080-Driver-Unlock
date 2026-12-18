@@ -147,8 +147,9 @@ reg add "HKLM\SYSTEM\CurrentControlSet\Control\Class\{4D36E968-E325-11CE-BFC1-08
 
 本项目仅用于技术研究与学习交流。
 
-详细的实验结果及注册表参数兼容性测试，请参阅[实验测试记录](TEST_RESULTS.zh-CN.md)。
-
 本项目为独立社区研究项目，与 NVIDIA 官方不存在隶属或授权关系。
 
 使用本项目提供的方法所产生的风险，由使用者自行承担。
+
+
+详细的实验结果及注册表参数兼容性测试，请参阅[实验测试记录](TEST_RESULTS.zh-CN.md)。
