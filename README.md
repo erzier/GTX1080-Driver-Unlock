@@ -32,6 +32,20 @@ Successful unlocking has been verified across tested driver branches ranging fro
 
 The listed ranges represent tested driver branches and do not guarantee compatibility with every individual driver release.
 
+## GUI Unlock Tool
+
+[Download the latest release](https://github.com/erzier/GTX1080-Driver-Unlock/releases/latest)
+
+- English and Simplified Chinese support
+- GPU search and registry instance selection
+- Registry parameter detection and modification
+- Optional registry backup
+- Parameter combination warnings
+
+Download and run `GTX1080-Driver-Unlock.bat`.
+
+Successful driver unlocking does not guarantee stable operation.
+
 ## Quick Start
 
 ### 1. Install the official NVIDIA driver
